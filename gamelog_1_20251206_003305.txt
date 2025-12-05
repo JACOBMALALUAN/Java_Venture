@@ -1,0 +1,70 @@
+================================================
+           JAVAVENTURE GAME LOG                 
+================================================
+
+Player: 1
+Game Started: 2025-12-06 00:32:41
+Starting Health: 100
+
+================================================
+
+>>> LEVEL 1 <<<: The Beginning
+  Enemies: 2
+
+  [WRONG] Wrong - Health: 75
+  -- ENEMY DEFEATED --
+
+  [CORRECT] Correct! +10 total | Score: 10
+  -- ENEMY DEFEATED --
+
+LEVEL 0 COMPLETED!
+  Time: 2 seconds
+  Health Remaining: 85
+  Health Lost: 25
+  Recovery: +10 HP for level clear
+  Current Score: 10
+  Base Points: 10
+  Combo Bonus: 0
+
+>>> LEVEL 2 <<<: Rising Challenge
+  Enemies: 2
+
+  [CORRECT] Correct! +15 total | Score: 25
+  -- ENEMY DEFEATED --
+
+  [WRONG] Wrong - Health: 60
+  [WRONG] Wrong - Health: 35
+  -- ENEMY DEFEATED --
+
+LEVEL 1 COMPLETED!
+  Time: 1 seconds
+  Health Remaining: 45
+  Health Lost: 50
+  Recovery: +10 HP for level clear
+  Current Score: 25
+  Base Points: 10
+  Combo Bonus: 5
+
+>>> LEVEL 3 <<<: Mid-Point Trial
+  Enemies: 2
+
+  [WRONG] Wrong - Health: 20
+  [CORRECT] Correct! +10 total | Score: 35
+  -- ENEMY DEFEATED --
+
+  [WRONG] Wrong - Health: 0
+  Player defeated!
+
+
+================================================
+GAME RESULT: GAME OVER - Health depleted at Level 3
+================================================
+
+FINAL STATISTICS:
+  Player: 1
+  Final Score: 35
+  Final Health: 0
+  Levels Completed: 2/5
+  Game Ended: 2025-12-06 00:33:05
+
+================================================
